@@ -2,4 +2,5 @@
 
 *You employ relevant mobile hardware.*
 
-### To be written during the progress of the projects
+- [Hack m.e. - Android, UXD](Hack-m.e.-Android,-UXD)
+- [Improve m.e. - iOS, UXD IXD](Improve-m.e.-iOS,-UXD-IXD)

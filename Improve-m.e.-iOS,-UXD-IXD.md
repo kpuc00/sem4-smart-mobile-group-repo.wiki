@@ -13,6 +13,9 @@ In this document, we will present how we implement Design Thinking through this 
 
 [![image](uploads/7a98b0aaf7f25ddb83faf327634c8e24/Pitch_video__Improve_me__Design_thinking_iOS_application-thumbnail.png)](https://stichtingfontys-my.sharepoint.com/:v:/g/personal/428100_student_fontys_nl/ESdDhI3KQMVKuJWXr6YU1J0B1PHhtvqvrZ9Li4E1bsSPkA?e=8PS07M)
 
+**Note:** <br>
+Due to Apple's security policy, we cannot make an iOS app installer (ipa file) as it is only possible to get applications from the App Store. And to upload an app there we need paid subscription.
+
 # Iterations
 
 ## Iteration 1 - 21/04 - 26/04/2021
@@ -49,7 +52,7 @@ In this last iteration we have been working mainly on the app prototype implemen
 
 # Virtual whiteboard
 As our team works online, we used “Miro” for better communication and visualization of the design process. 
-https://miro.com/app/board/o9J_lM5E_u4=/
+https://miro.com/app/board/o9J_lIF4S7Q=/
 
 # Phases
 
@@ -221,6 +224,27 @@ How might we make an easy to use application?
 - Avoid too much text
 - Predictable interface
 - Personalization
+
+### Storyboards
+
+**Seasoned Professional Patricia** <br>
+<img src="uploads/7d39c2836ec3765d5ce99cffc42c0261/Screenshot_2021-05-24_at_18.07.14.png" width="20%"> 
+<img src="uploads/76f83337fd0d657d1c827d926b4478cb/Screenshot_2021-05-24_at_18.07.24.png" width="20%"> 
+<img src="uploads/3223dbb64597494d8b42a9c3a3f217e6/Screenshot_2021-05-24_at_18.07.38.png" width="20%"> 
+<img src="uploads/51447253baf070892cce7f13106e7a0c/Screenshot_2021-05-24_at_18.07.52.png" width="20%"> 
+<img src="uploads/61ccb440596c3f2a88deb19c2c683bd0/Screenshot_2021-05-24_at_18.08.04.png" width="20%"> 
+<img src="uploads/41d42ec3fe8afb7403072ce04e0e0fbe/Screenshot_2021-05-24_at_18.08.12.png" width="20%"> 
+<img src="uploads/e412d8dc020d3855c12dbf928fce4464/Screenshot_2021-05-24_at_18.08.24.png" width="20%"> 
+
+**Carring Grandmother Anita** <br>
+<img src="uploads/ebc26e1af394f219eb369cd9a360a379/Screenshot_2021-05-24_at_23.38.49.png" width="20%">
+<img src="uploads/c5759f811c3464b51096b475edefe4f0/Screenshot_2021-05-24_at_23.39.00.png" width="20%">
+<img src="uploads/8952ec462184d67b6c2f8cc185ae24db/Screenshot_2021-05-24_at_23.39.10.png" width="20%">
+<img src="uploads/f60787de909f9c9d1c03bcb2caaf56ab/Screenshot_2021-05-24_at_23.39.24.png" width="20%">
+<img src="uploads/30a3ab9766cde7b4e4417bd19591b73c/Screenshot_2021-05-24_at_23.39.35.png" width="20%">
+<img src="uploads/8f9d1b677abdc05329d1fd132405bc94/Screenshot_2021-05-24_at_23.39.44.png" width="20%">
+<img src="uploads/4f1e99e37321a1fca5e34462e7acbe7a/Screenshot_2021-05-24_at_23.39.51.png" width="20%">
+<img src="uploads/284ada9cc30691352fe79c41ebec7575/Screenshot_2021-05-24_at_23.39.58.png" width="20%">
 
 ## Prototype
 The process of converting the ideas into Sketches, Wireframes, Mock-ups and Prototypes(static and interactive). It is an iterative process that might even get you back to the Define phase with fresh ideas. It is recommended to use multiple prototype techniques and methods, in order to create a better testable prototype in the end.
