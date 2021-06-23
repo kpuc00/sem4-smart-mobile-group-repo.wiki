@@ -8,7 +8,7 @@ The semester is split into 4 blocks:
 - **[Open me](Open-m.e.-PWA,-HCD)** - Mobile application will be made that run on multiple devices using PWA technology. During the design phase we will make use of Human centered design techniques.
 - **[Hack me](Hack-m.e.-Android,-UXD)** - Mobile application will be made that run on Android devices. During the design phase we will make use of User Experience techniques. The app will have a rich User Experience.
 - **[Improve me](Improve-m.e.-iOS,-UXD-IXD)** - Mobile application will be made that run on IOS devices. During the design phase we will make use of Interaction Design techniques.
-- **[Industry project](Industry-project)** - This is a bigger project given by a client and we will work in a team of 4-5 fellow students.
+- **[Industry project](Industry-project)** - This is a bigger project given by a client and we will work in a team of 5 fellow students.
 
 ## Learning outcomes
 
